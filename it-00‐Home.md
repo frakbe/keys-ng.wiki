@@ -1,6 +1,6 @@
 # Keys NG
 
-Keys NG è un password manager OpenPGP multipiattaforma, riscritto in Python a partire dall'idea del progetto Keys originale.
+Keys NG è un password manager OpenPGP multipiattaforma, riscritto in Python a partire dall'idea del progetto [Keys](https://sf.net/projects/keys) originale.
 
 ## Finalità
 
