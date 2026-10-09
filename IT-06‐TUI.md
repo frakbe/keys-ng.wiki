@@ -1,5 +1,8 @@
 # Guida alla TUI
 
+<img width="1699" height="952" alt="immagine" src="https://github.com/user-attachments/assets/9b8c34ca-0bc8-49da-9fac-e5fb64d6c8e1" />
+
+
 Avviare la TUI con:
 
     keys-ng-tui ~/vaults/personale
