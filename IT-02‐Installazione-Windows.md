@@ -4,13 +4,14 @@
 
 Il pacchetto MSI viene prodotto con Briefcase. Scaricare l'MSI della release e installarlo con il programma di installazione di Windows.
 
-Il pacchetto nativo è rivolto principalmente alla GUI. Per usare CLI e TUI con lo stesso vault, installare anche il wheel in un ambiente Python:
+Esistono tre pacchetti nativi, per GUI, TUI e CLI. Possono anche essere installati tutti assieme. In alternativa è sempre possibile utilizzare il pacchetto wheel in un ambiente Python:
 
     py -m venv %USERPROFILE%\venvs\keys-ng
     %USERPROFILE%\venvs\keys-ng\Scripts\activate
     py -m pip install keys_ng-0.1.25-py3-none-any.whl
 
-Installare GnuPG separatamente e verificare il percorso nelle preferenze oppure con keys-ng doctor.
+Su Windows, GnuPG non è presente di default nel sistema, occorre quindi installarlo (si consiglia [GPG4WIN](https://www.gpg4win.org/).
+La configurazione di GPG4WIN e di Kleopatra non fa parte di questo manuale. Keys-NG dovrebbe riuscire a trovare nativamente il percorso di installazione di gpg e gpg-agent, altrimenti è possibile impostare direttamente il percorso dei binari nelle preferenze e controllarli con il comando da CLI ``keys-ng doctor``.
 
 ## Avvio
 
