@@ -39,7 +39,7 @@ Keys NG delega le operazioni crittografiche a GnuPG e non gestisce direttamente 
 - [Compilazione da sorgenti](/frakbe/keys-ng/wiki/IT-04‐Build-da-sorgenti)
 - [Guida alla GUI](/frakbe/keys-ng/wiki/IT-05%E2%80%90GUI)
 - [Guida alla TUI](/frakbe/keys-ng/wiki/IT-06‐TUI)
-- [Guida alla CLI](/frakbe/keys-ng/wiki/IT-07‐CLI
+- [Guida alla CLI](/frakbe/keys-ng/wiki/IT-07‐CLI)
 - [Funzionalità Inbox](/frakbe/keys-ng/wiki/IT-08‐Funzionalità-INBOX)
 - [Importazione ed esportazione con KeepassXC](/frakbe/keys-ng/wiki/IT-09‐Importazione-ed-esportazione-con-KeepassXC)
 - [Importazione da Keys (legacy)](/frakbe/keys-ng/wiki/IT-10‐Importazione-da-Keys-(legacy))
