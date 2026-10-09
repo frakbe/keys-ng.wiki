@@ -1,6 +1,6 @@
 # Guida alla TUI
 
-<img width="1699" height="952" alt="immagine" src="https://github.com/user-attachments/assets/9b8c34ca-0bc8-49da-9fac-e5fb64d6c8e1" />
+<img width="1023" height="680" alt="immagine" src="https://github.com/user-attachments/assets/399310a1-8ab7-425d-86a9-5e342c33c36b" />
 
 
 Avviare la TUI con:
