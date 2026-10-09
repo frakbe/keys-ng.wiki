@@ -33,17 +33,17 @@ Keys NG delega le operazioni crittografiche a GnuPG e non gestisce direttamente 
 
 ## Pagine del Wiki
 
-- Installazione GNU/Linux: Installation-Linux.md
-- Installazione Windows: Installation-Windows.md
-- Installazione macOS: Installation-macOS.md
-- Compilazione da sorgenti: Build-from-source.md
-- Guida alla CLI: CLI.md
-- Guida alla TUI: TUI.md
-- Guida alla GUI: GUI.md
-- Inbox e voci standalone: Inbox.md
-- KeePassXC: importazione ed esportazione: KeePassXC.md
-- Migrazione da Keys legacy: Legacy.md
-- Gestione avanzata del vault: Advanced-Vault-Management.md
+- [Installazione GNU/Linux](/frakbe/keys-ng/wiki/IT-01%E2%80%90Installazione-Linux)
+- [Installazione Windows](/frakbe/keys-ng/wiki/IT-02%E2%80%90Installazione-Windows)
+- [Installazione macOS](/frakbe/keys-ng/wiki/IT-03‐Installazione-MacOS)
+- [Compilazione da sorgenti](/frakbe/keys-ng/wiki/IT-04‐Build-da-sorgenti)
+- [Guida alla GUI](/frakbe/keys-ng/wiki/IT-05%E2%80%90GUI)
+- [Guida alla TUI](/frakbe/keys-ng/wiki/IT-06‐TUI)
+- [Guida alla CLI](/frakbe/keys-ng/wiki/IT-07‐CLI
+- [Funzionalità Inbox](/frakbe/keys-ng/wiki/IT-08‐Funzionalità-INBOX)
+- [Importazione ed esportazione con KeepassXC](/frakbe/keys-ng/wiki/IT-09‐Importazione-ed-esportazione-con-KeepassXC)
+- [Importazione da Keys (legacy)](/frakbe/keys-ng/wiki/IT-10‐Importazione-da-Keys-(legacy))
+- [Comandi avanzati](/frakbe/keys-ng/wiki/IT-11‐Comandi-avanzati)
 
 ## Stato del progetto
 
