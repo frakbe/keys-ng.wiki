@@ -42,7 +42,13 @@ La procedura guidata:
 
 L'originale nel vault non viene modificato.
 
+<img width="1309" height="458" alt="immagine" src="https://github.com/user-attachments/assets/b0c7bfcb-460a-4e31-8ba5-6bdc1bd3e7de" />
+
+
 ## Importazione nel vault destinatario
+
+<img width="819" height="547" alt="immagine" src="https://github.com/user-attachments/assets/c8e68425-40d3-47dd-bf15-decbb49d0165" />
+
 
 Il destinatario copia il file in VAULT/inbox/ e verifica i firmatari autorizzati:
 
