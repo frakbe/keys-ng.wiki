@@ -32,11 +32,14 @@ La GUI consente di aprire più vault in schede verticali. Ogni vault mantiene ca
 Il dialogo Impostazioni → Preferenze modifica lingua, vista iniziale, blocco automatico, backend GnuPG, eseguibili gpg/gpgconf, verifica GnuPG, timeout clipboard, colori e durata dell'avviso TUI, terminale e opzioni SSH, e client/opzioni RDP per sistema operativo.
 
 <img width="711" height="663" alt="immagine" src="https://github.com/user-attachments/assets/18bf953e-6e5c-42a6-a302-09e3815ddd19" />
+
 <img width="711" height="663" alt="immagine" src="https://github.com/user-attachments/assets/99a0f09c-a4e0-4812-933e-c84f3a95aa6c" />
 
 Le opzioni SSH/RDP sono argv, non comandi shell. Per esempio, due argomenti distinti devono essere inseriti su due righe distinte.
 
-<img width="41" height="41" alt="immagine" src="https://github.com/user-attachments/assets/21aa4b1b-64e4-4bc4-9f80-3ad3bd19fff9" />
+
+<img width="724" height="660" alt="immagine" src="https://github.com/user-attachments/assets/31f7a27d-3901-4d16-a342-343ee7f021b7" />
+
 <img width="721" height="662" alt="immagine" src="https://github.com/user-attachments/assets/808ec48c-d99c-4264-bdc2-0e714c0f8a7d" />
 
 
@@ -44,8 +47,8 @@ Le opzioni SSH/RDP sono argv, non comandi shell. Per esempio, due argomenti dist
 
 La GUI supporta creazione, modifica, spostamento ed eliminazione di voci e cartelle. Il tipo della voce può essere generico, Web/URL, SSH o RDP. Sono disponibili password generate, TOTP, tags, note, riferimenti UUID e azioni strutturate.
 
+
+
 <img width="493" height="628" alt="immagine" src="https://github.com/user-attachments/assets/0f33c4b3-7f36-42dc-a3b5-fb814bc4689b" />
-
-
 
 Dal menu Entry è possibile esportare la voce in XML KeePassXC o avviare l'esportazione standalone. L'esportazione standalone è guidata e permette di scegliere una chiave pubblica importata da file o già presente nel keyring.
